@@ -4,13 +4,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ch 7: Forms</title>
-  <!-- <link rel="stylesheet" href="forms.css"> -->
+  <link rel="stylesheet" href="forms.css">
 </head>
 <body>
-  <form action="submit.html" method="GET">
-    <label>Email</label> <input name="email">
-    <label>Password</label> <input name="password">
-    <button>Create account</button>
+  <form action="submit.html" method="get">
+    <h2>Create an account</h2>
+    <div>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+    </div>
+    <div>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" autocomplete="new-password"
+             minlength="8" required>
+    </div>
+    <fieldset>
+      <legend>Choose your topics</legend>
+      <div>
+        <input type="checkbox" id="coding" name="topic" value="coding">
+        <label for="coding">Coding</label>
+      </div>
+      <div>
+        <input type="checkbox" id="tools" name="topic" value="tools">
+        <label for="tools">Tools and software</label>
+      </div>
+      <div>
+        <input type="checkbox" id="productivity" name="topic" value="productivity">
+        <label for="productivity">Productivity</label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Choose your frequency</legend>
+      <div>
+        <input type="radio" id="weekly" name="frequency" value="weekly">
+        <label for="weekly">Weekly</label>
+      </div>
+      <div>
+        <input type="radio" id="monthly" name="frequency" value="monthly">
+        <label for="monthly">Monthly</label>
+      </div>
+    </fieldset>
+    <button type="submit">Create account</button>
   </form>
 
 </body>

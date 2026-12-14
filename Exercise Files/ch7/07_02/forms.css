@@ -32,7 +32,7 @@ fieldset label {
 
 
 
-* {
+* * {
   box-sizing: border-box;
 }
 body {
